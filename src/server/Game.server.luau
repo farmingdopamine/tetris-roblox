@@ -1,0 +1,1 @@
+-- Single-player gameplay is client-authoritative in this recreation.
